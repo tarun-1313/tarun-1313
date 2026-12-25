@@ -75,11 +75,13 @@ I can spend hours debugging one tiny issue… and still get excited when the sol
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
+### 🚀 Featured Repository
 
 <div align="center">
 
-<img src="https://github-contributor-stats.vercel.app/api?username=tarun-1313&limit=5&theme=github_dark&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" width="85%" />
+<a href="https://github.com/tarun-1313/TachyonPulse">
+  <img src="https://gitshine.com/api/pin/?username=tarun-1313&repo=TachyonPulse&theme=github_dark" alt="TachyonPulse repository card" width="85%" />
+</a>
 
 </div>
 
@@ -90,7 +92,9 @@ I can spend hours debugging one tiny issue… and still get excited when the sol
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=tarun-1313&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" width="100%" />
+<a href="https://github.com/tarun-1313">
+  <img src="https://gitshine.com/trophy?username=tarun-1313&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" width="100%" />
+</a>
 
 </div>
 
@@ -116,7 +120,9 @@ I can spend hours debugging one tiny issue… and still get excited when the sol
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tarun-1313&theme=github-compact&hide_border=true&area=true" alt="Tarun's GitHub Contribution Activity Graph" width="100%" />
+<a href="https://gitshine.com/stats/tarun-1313">
+  <img src="https://gitshine.com/card/tarun-1313?theme=dark" alt="Tarun's GitHub contribution activity and statistics" width="100%" />
+</a>
 
 </div>
 
