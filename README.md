@@ -76,13 +76,23 @@ I can spend hours debugging one tiny issue… and still get excited when the sol
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=tarun-1313&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+<div align="center">
+
+<img src="https://github-contributor-stats.vercel.app/api?username=tarun-1313&limit=5&theme=github_dark&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" width="85%" />
+
+</div>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=tarun-1313&icon=0&color=0)](https://visitcount.itsvg.in)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=tarun-1313&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=tarun-1313&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" width="100%" />
+
+</div>
 
 
 <div align="center">
@@ -106,7 +116,7 @@ I can spend hours debugging one tiny issue… and still get excited when the sol
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tarun-1313&bg_color=0D1117&color=00BCD4&line=00BCD4&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tarun-1313&theme=github-compact&hide_border=true&area=true" alt="Tarun's GitHub Contribution Activity Graph" width="100%" />
 
 </div>
 
