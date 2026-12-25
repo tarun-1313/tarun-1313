@@ -71,10 +71,6 @@ I can spend hours debugging one tiny issue… and still get excited when the sol
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=tarun-1313&theme=codeSTACKr&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=tarun-1313&theme=codeSTACKr&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tarun-1313&theme=codeSTACKr&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
@@ -87,5 +83,32 @@ I can spend hours debugging one tiny issue… and still get excited when the sol
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=tarun-1313&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+
+<div align="center">
+
+# 📊 GitHub Statistics
+
+<table>
+<tr>
+<td>
+<img src="https://github-readme-stats.vercel.app/api?username=tarun-1313&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true&title_color=00BCD4&icon_color=00BCD4&text_color=FFFFFF&bg_color=0D1117" height="195" />
+</td>
+<td>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=tarun-1313&theme=transparent&hide_border=true&background=0D1117&ring=00BCD4&fire=00BCD4&currStreakLabel=00BCD4&sideLabels=FFFFFF&dates=AAAAAA" height="195" />
+</td>
+</tr>
+</table>
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tarun-1313&bg_color=0D1117&color=00BCD4&line=00BCD4&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
